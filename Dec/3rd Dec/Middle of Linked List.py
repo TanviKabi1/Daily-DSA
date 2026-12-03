@@ -13,6 +13,6 @@ class Node(object):
 a = Node(1)
 a.next = Node(2)
 a.next.next = Node(3)
-a.next.next.next = Node(4)
+a.next.next.next = Node(4) #moving
 a.next.next.next.next = Node(5)
 print(Solution().middleLL(a).val)
